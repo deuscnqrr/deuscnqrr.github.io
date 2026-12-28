@@ -209,18 +209,19 @@ dl.two .way dt{color:var(--ice);font-size:19px;line-height:1.3;margin-bottom:2px
 .case .chain{list-style:none;margin-top:0;color:var(--text)}
 .case .chain>li{position:relative;border:0;padding:0 0 34px 72px;min-height:44px}
 .chain>li::before{content:"";position:absolute;left:21px;top:48px;bottom:4px;width:1px;background:#ffffff55}
-.chain>li.hit::before{background:repeating-linear-gradient(var(--ice) 0 4px,transparent 4px 10px)}
+.chain>li.hit::before{background:repeating-linear-gradient(var(--wine) 0 4px,transparent 4px 10px)}
 .chain>li.end{padding-bottom:0}
 .chain>li.end::before{content:none}
 .chain i{position:absolute;left:0;top:0;width:44px;height:44px;border-radius:50%;border:1px solid #ffffff77;display:grid;place-items:center}
 .chain svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .chain b{display:block;font-weight:600;font-size:18px;line-height:44px}
-.chain svg.thief{width:32px;height:32px;fill:#0d1b27;stroke:none}
-.chain svg.thief .f{fill:var(--ice)}
+.chain{--wine:#973d60}
+.chain svg.thief{width:32px;height:32px;fill:var(--wine);stroke:none}
+.chain svg.thief .f{fill:var(--bg)}
 .audit h3{font-size:clamp(30px,3.4vw,44px)}
-.chain .hit i{background:var(--ice);border-color:var(--ice);color:#0d1b27}
-.chain .hit>b{color:var(--ice);font:italic 400 clamp(22px,3vw,30px)/44px M,monospace}
-.chain svg.ring{position:absolute;width:76px;height:76px;left:-17px;top:-17px;color:var(--ice);stroke-width:2.4;pointer-events:none}
+.chain .hit i{border-color:transparent}
+.chain .hit>b{color:var(--wine);font:italic 400 clamp(22px,3vw,30px)/44px M,monospace}
+.chain svg.ring{position:absolute;width:76px;height:76px;left:-17px;top:-17px;color:var(--wine);stroke-width:2.4;pointer-events:none}
 .chain span{display:block;color:var(--mute);font-size:15px;line-height:1.4}
 .chain dl:not(.facts){margin-top:16px;gap:0;border:1px solid var(--line);border-radius:4px;background:#ffffff0a;padding:4px 18px}
 .chain dl div{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:2px 16px;padding:10px 0;font-size:15px;line-height:1.4}

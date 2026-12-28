@@ -325,6 +325,16 @@ footer h2 .hand{--sw:4.5px}
 @media(max-width:860px){.index{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.index{grid-template-columns:minmax(0,1fr);gap:8px}.hand>svg{--sw:2.2px}.stats{gap:6px}.stats div{padding:10px 8px}.no{font-size:13px}}
 @media print{.hand>svg{clip-path:none}}
+
+/* bigger chat */
+@media(min-width:861px){
+.agent .chat{gap:clamp(14px,1.5vw,20px);font-size:clamp(18px,1.6vw,22px)}
+.agent .m{max-width:88%;padding:.75em 1.05em;border-radius:24px 24px 24px 6px}
+.agent .m.a{border-radius:24px 24px 6px 24px}
+.agent .voice{gap:14px}
+.agent .voice svg{width:8.2em;height:auto}
+.agent .cap{font-size:13px;margin-top:20px}
+}
 </style>
 </head>
 <body>

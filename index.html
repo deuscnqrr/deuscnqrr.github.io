@@ -462,7 +462,7 @@ document.getElementById('m').innerHTML=`
 <div class="rule" aria-hidden="true"><i></i>${star}</div>
 <dl class="facts"><dt>[${t.fl[0]}]</dt><dd>${t.loc}</dd><dt>[${t.fl[1]}]</dt><dd>${t.role}</dd><dt>[${t.fl[2]}]</dt><dd>${t.sub}</dd></dl>${links}</div></section>
 <div class="path"><div class="guide" aria-hidden="true"><div class="fill"></div>${star.replace('class="star"','class="tip"')}</div>
-<div class="w ptitle" id="projects"><h2>${t.projects}</h2><div class="index">${['erp','agent','ads','fuel','flow','content','docs','market','crm','audit'].map((k,i)=>`<button data-case="${k}">${[e,a,d,f,n,p,r,m,k,q][i].h}</button>`).join('')}</div></div>
+<div class="w ptitle" id="projects"><h2>${t.projects}</h2><div class="index">${['erp','agent','ads','fuel','flow','content','docs','market','crm','audit'].map((id,i)=>`<button data-case="${id}">${[e,a,d,f,n,p,r,m,k,q][i].h}</button>`).join('')}</div></div>
 <article class="case erp dark grain"><div class="w"><div>${head(e)}<p class="stack">Python · FastAPI · SQLite · Claude</p><a class="more" href="${URLS.fh}" target="_blank" rel="noopener">${e.more}</a></div>
 <div><div class="mail"><p class="from">zakupy@hydroszablon.example</p><p>${t.v.a}<mark>${t.v.hl}</mark>${t.v.b}</p></div>
 <div class="order"><b>${t.v.item}</b><p class="qty"><s>200</s><span>300</span><span class="mono">${t.v.pcs}</span></p><p class="ask">${t.v.ask}</p></div>

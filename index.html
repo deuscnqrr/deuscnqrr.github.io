@@ -486,16 +486,20 @@ document.getElementById('m').innerHTML=`
 <div class="rule" aria-hidden="true"><i></i>${star}</div>
 <dl class="facts"><dt>[${t.fl[0]}]</dt><dd>${t.loc}</dd><dt>[${t.fl[1]}]</dt><dd>${t.role}</dd><dt>[${t.fl[2]}]</dt><dd>${t.sub}</dd></dl>${links}</div></section>
 <div class="path"><div class="guide" aria-hidden="true"><div class="fill"></div>${star.replace('class="star"','class="tip"')}</div>
-<div class="w ptitle" id="projects"><h2>${t.projects}</h2><div class="index">${['erp','agent','ads','fuel','flow','content','docs','market','crm','price','auction','call','audit'].map((id,i)=>`<button data-case="${id}">${[e,a,d,f,n,p,r,m,k,x,z,c,q][i].h}</button>`).join('')}</div></div>
-<article class="case erp dark grain"><div class="w"><div>${head(e)}<p class="stack">Python · FastAPI · SQLite · Claude</p><a class="more" href="${URLS.fh}" target="_blank" rel="noopener">${e.more}</a></div>
-<div><div class="mail"><p class="from">zakupy@hydroszablon.example</p><p>${t.v.a}<mark>${t.v.hl}</mark>${t.v.b}</p></div>
-<div class="order"><b>${t.v.item}</b><p class="qty"><s>200</s><span>300</span><span class="mono">${t.v.pcs}</span></p><p class="ask">${t.v.ask}</p></div>
-<p class="cap">${t.v.note}</p><div class="stats">${t.v.s.map(x=>`<div><b>${x[0]}</b>${x[1]}</div>`).join('')}</div></div></div></article>
+<div class="w ptitle" id="projects"><h2>${t.projects}</h2><div class="index">${['call','agent','ads','content','erp','fuel','flow','docs','market','crm','price','auction','audit'].map((id,i)=>`<button data-case="${id}">${[c,a,d,p,e,f,n,r,m,k,x,z,q][i].h}</button>`).join('')}</div></div>
+<article class="case content market call dark grain"><div class="w"><div>${head(c)}<p class="stack">${c.stack}</p></div>
+<div><ol class="pipe" aria-label="${c.how}">${c.steps.map(x=>`<li>${x}</li>`).join('')}</ol><p class="pipe-after">${c.after}</p><div class="shots">${['cold','clients','summary'].map((n,i)=>`<a href="img/call-assistant-${n}.jpg" target="_blank" rel="noopener"><img class="shot" src="img/call-assistant-${n}.jpg" alt="${c.shots[i]}" width="1920" height="1200" loading="lazy"></a>`).join('')}</div></div></div></article>
 <article class="case agent dark grain"><div class="light soft"></div><div class="w"><div>${head(a)}<p class="stack">Claude Code · Claude / OpenAI API · Python · messenger APIs</p></div>
 <div><div class="chat"><div class="m">${a.q}</div><div class="m a">${a.ans}</div><div class="m voice">${wave}<span>${a.voice}</span></div><div class="m a">${a.ans2}</div></div><p class="cap">[${a.cap}]</p></div></div></article>
 <article class="case ads dark grain"><div class="w"><div>${head(d)}<p class="stack">Claude API · Python · Miro</p></div>
 <div class="costs"><div class="cost"><b>${d.u1}</b><p><span>${d.c1}</span><span class="frames" aria-hidden="true">${fr([[62,62],[54,70],[40,92]])}</span></p></div>
 <div class="cost"><b>${d.u2}</b><p><span>${d.c2}</span><span class="frames video" aria-hidden="true">${fr([[40,92],[62,62],[92,52]])}</span></p></div></div></div></article>
+<article class="case content dark grain"><div class="w"><div>${head(p)}<p class="stack">${p.stack}</p></div>
+<div><a href="img/content-pipeline-n8n.png" target="_blank" rel="noopener"><img class="shot" src="img/content-pipeline-n8n.png" alt="${p.alt}" width="1362" height="904" loading="lazy"></a></div></div></article>
+<article class="case erp dark grain"><div class="w"><div>${head(e)}<p class="stack">Python · FastAPI · SQLite · Claude</p><a class="more" href="${URLS.fh}" target="_blank" rel="noopener">${e.more}</a></div>
+<div><div class="mail"><p class="from">zakupy@hydroszablon.example</p><p>${t.v.a}<mark>${t.v.hl}</mark>${t.v.b}</p></div>
+<div class="order"><b>${t.v.item}</b><p class="qty"><s>200</s><span>300</span><span class="mono">${t.v.pcs}</span></p><p class="ask">${t.v.ask}</p></div>
+<p class="cap">${t.v.note}</p><div class="stats">${t.v.s.map(x=>`<div><b>${x[0]}</b>${x[1]}</div>`).join('')}</div></div></div></article>
 <article class="case fuel dark grain"><div class="w"><div>${head(f)}<p class="stack">${f.stack}</p></div>
 <div><table class="tbl"><thead><tr>${f.th.map(x=>`<th>${x}</th>`).join('')}</tr></thead><tbody>${f.rows.map((x,i)=>`<tr>${x.map((c,j)=>j==3&&i==1?`<td><mark>${c}</mark></td>`:`<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table>
 <div class="order"><b>${f.gb}</b><p class="gap">${f.gp}</p><p class="ask">${f.ga}</p></div>
@@ -503,8 +507,6 @@ document.getElementById('m').innerHTML=`
 <article class="case flow dark grain"><div class="w"><div>${head(n)}<p class="stack">${n.stack}</p></div>
 <div><ol class="steps">${n.steps.map(x=>`<li>${x}</li>`).join('')}<li class="fb">${n.fb}</li></ol>
 <div class="costs"><div class="cost"><b>${n.big}</b><p><span>${n.cap}</span></p></div></div><p class="cap">${n.note}</p></div></div></article>
-<article class="case content dark grain"><div class="w"><div>${head(p)}<p class="stack">${p.stack}</p></div>
-<div><a href="img/content-pipeline-n8n.png" target="_blank" rel="noopener"><img class="shot" src="img/content-pipeline-n8n.png" alt="${p.alt}" width="1362" height="904" loading="lazy"></a></div></div></article>
 <article class="case docs dark grain"><div class="w"><div>${head(r)}<p class="stack">${r.stack}</p></div>
 <div><div class="chat"><div class="m">${r.q}</div><div class="m a">${r.ans}<span class="quote">${r.quote}</span><span class="src">${r.src}</span></div><div class="m">${r.q2}</div><div class="m a">${r.ans2}</div></div>
 <div class="costs"><div class="cost"><b>${r.big}</b><p><span>${r.cap}</span></p></div></div><p class="cap">${r.note}</p></div></div></article>
@@ -515,8 +517,6 @@ document.getElementById('m').innerHTML=`
 <article class="case content market price dark grain"><div class="w"><div>${head(x)}<p class="stack">${x.stack}</p></div>
 <div><a href="img/price-monitor.jpg" target="_blank" rel="noopener"><img class="shot" src="img/price-monitor.jpg" alt="${x.alt}" width="1920" height="1200" loading="lazy"></a></div></div></article>
 <article class="case content market auction dark grain"><div class="w"><div>${head(z)}<p class="stack">${z.stack}</p></div><div><ol class="pipe" aria-label="${z.how}">${z.steps.map(x=>`<li>${x}</li>`).join('')}</ol><div class="fields"><p>${z.on}</p>${z.fields.map(x=>`<span>${x}</span>`).join('')}</div></div></div></article>
-<article class="case content market call dark grain"><div class="w"><div>${head(c)}<p class="stack">${c.stack}</p></div>
-<div><ol class="pipe" aria-label="${c.how}">${c.steps.map(x=>`<li>${x}</li>`).join('')}</ol><p class="pipe-after">${c.after}</p><div class="shots">${['cold','clients','summary'].map((n,i)=>`<a href="img/call-assistant-${n}.jpg" target="_blank" rel="noopener"><img class="shot" src="img/call-assistant-${n}.jpg" alt="${c.shots[i]}" width="1920" height="1200" loading="lazy"></a>`).join('')}</div></div></div></article>
 <article class="case audit dark grain"><div class="w"><div>${head(q)}<p class="stack">${q.stack}</p></div>
 <div><ol class="chain"><li><i>${ico.mail}</i><b>${q.steps[0]}</b></li><li><i>${ico.spark}</i><b>${q.steps[1]}</b></li>
 <li class="hit"><i>${ico.thief}${ico.ring}</i><b>${q.risks[0][0]}</b><span>${q.risks[0][1]}</span><dl>${q.risks.slice(1).map(x=>`<div><dt>${x[0]}</dt><dd>${x[1]}</dd></div>`).join('')}</dl></li>
@@ -548,7 +548,7 @@ const pick=()=>{const h=location.hash.slice(1);if(T[h])return h;const n=(navigat
 let timer;function go(l){const m=document.getElementById('m');m.classList.add('swap');clearTimeout(timer);timer=setTimeout(()=>{render(l);m.classList.remove('swap')},220)}
 document.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{history.replaceState(null,'','#'+b.dataset.l);go(b.dataset.l)});
 document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{const s=document.getElementById(b.dataset.go);scrollTo({top:s.getBoundingClientRect().top+scrollY-60})});
-document.getElementById('m').addEventListener('click',ev=>{const b=ev.target.closest('[data-case]');if(b)scrollTo({top:document.querySelector('.case.'+b.dataset.case).getBoundingClientRect().top+scrollY-60})});
+document.getElementById('m').addEventListener('click',ev=>{const b=ev.target.closest('[data-case]');if(b)scrollTo({top:document.querySelector({content:'.case.content:not(.market)',market:'.case.market:not(.crm):not(.price):not(.auction):not(.call)'}[b.dataset.case]||'.case.'+b.dataset.case).getBoundingClientRect().top+scrollY-60})});
 addEventListener('hashchange',()=>go(pick()));
 render(pick());
 </script>
